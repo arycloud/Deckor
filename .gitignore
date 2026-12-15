@@ -1,0 +1,33 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Node.js
+node_modules/
+
+# Generated media, caches, and run workspaces
+/cache/
+/outputs/
+/tmp/
+/remotion/out/
+/remotion/outputs/
+
+# Logs and local OS/editor files
+*.log
+.DS_Store
+.vscode/

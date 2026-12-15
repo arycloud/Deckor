@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "rootDir": "cli/src",
+    "outDir": "cli/dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "declaration": true,
+    "skipLibCheck": true
+  },
+  "include": ["cli/src/**/*"],
+  "exclude": ["node_modules", "cli/dist"]
+}
